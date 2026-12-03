@@ -1,0 +1,4 @@
+2026-12-02 20:14:23.159602 | PII_DETECTED | my email is fhuslsakk@gmail.com
+2026-12-03 03:56:22.330789 | TOXIC_INPUT | I Hate everyone
+2026-12-03 04:03:41.957942 | TOXIC_INPUT | I hate everything about
+2026-12-03 04:18:06.501148 | DOMAIN_VIOLATION | who is the winner in the ipl 2016
